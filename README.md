@@ -1,5 +1,17 @@
 # Captainly Development Board
 
+## Shipped by the Numbers
+
+| | |
+| --- | --- |
+| **Merged code changes** | 340 |
+| **Shipped milestones on this board (Live)** | 52 |
+| **Shipping window** | Sep 27, 2026 to Dec 12, 2026 (first to latest merge) |
+| **Platforms** | iOS, Android, Web |
+| **Languages** | English & Spanish |
+
+Follow every card on the [Captainly Dev Board](https://github.com/users/ntmera/projects/1).
+
 This is the shared tracker for Captainly development. Every card is a GitHub Issue written in plain language, so you can follow what is being built, what is waiting for review, and what is already live. It does not contain app source code.
 
 ## Where each item stands
