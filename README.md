@@ -4,9 +4,9 @@
 
 | | |
 | --- | --- |
-| **Merged code changes** | 400 |
-| **Shipped milestones on this board (Live)** | 100 |
-| **Shipping window** | Sep 27, 2026 to Dec 18, 2026 (first to latest merge) |
+| **Merged code changes** | 406 |
+| **Shipped milestones on this board (Live)** | 123 |
+| **Shipping window** | Sep 27, 2026 to Dec 20, 2026 (first to latest merge) |
 | **Platforms** | iOS, Android, Web |
 | **Languages** | English & Spanish |
 
